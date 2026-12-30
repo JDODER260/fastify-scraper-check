@@ -1,0 +1,71 @@
+{
+  "name": "fastify-scraper-check",
+  "version": "0.1.0",
+  "description": "An \"Are you human?\" page for the visitors of your Fastify site who look like scrapers and AI crawlers, and only for them.",
+  "keywords": [
+    "fastify",
+    "fastify-plugin",
+    "nestjs",
+    "scraper",
+    "bot",
+    "bot-detection",
+    "ai-crawler",
+    "gptbot",
+    "turnstile",
+    "hcaptcha",
+    "recaptcha",
+    "captcha",
+    "rate-limit"
+  ],
+  "license": "MIT",
+  "author": "JDODER260",
+  "homepage": "https://github.com/JDODER260/fastify-scraper-check#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JDODER260/fastify-scraper-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JDODER260/fastify-scraper-check/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "commonjs",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.d.ts",
+    "CHANGELOG.md",
+    "DISCLAIMER.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "scraper-check": "^0.1.1"
+  },
+  "peerDependencies": {
+    "fastify": ">=4.10"
+  },
+  "devDependencies": {
+    "@fastify/helmet": "^13.2.0",
+    "@fastify/static": "^10.1.10",
+    "@nestjs/common": "^12.8.0",
+    "@nestjs/core": "^12.8.0",
+    "@nestjs/platform-fastify": "^12.8.0",
+    "@types/node": "^20.19.43",
+    "fastify": "^5.12.0",
+    "fastify4": "npm:fastify@^4.29.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "typescript": "^6.0.3"
+  }
+}
